@@ -1,0 +1,29 @@
+# Normalize text/code files across Linux, macOS, and Windows
+* text=auto eol=lf
+*.cs text diff=csharp
+*.shader text
+*.cginc text
+*.hlsl text
+*.json text
+*.asmdef text
+*.asmref text
+
+# Keep Unity YAML assets as text so diffs/merges stay readable
+*.unity text
+*.prefab text
+*.mat text
+*.asset text
+*.anim text
+*.controller text
+
+# Small Blender sources & media (only switch to filter=lfs if files grow large)
+*.blend binary
+*.blend1 binary
+*.fbx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+
