@@ -9,5 +9,3 @@ Expanded version of my submission for the 2026 GMTK Game Jam (theme: "Countdown"
 
 ## Play
 - **itch.io:** https://anyamisban.itch.io/driv-three-are
-- **Y8:** Coming soon
-- **CrazyGames:** Coming soon
